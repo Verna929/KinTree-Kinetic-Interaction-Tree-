@@ -1,6 +1,6 @@
 # KinTree-Kinetic-Interaction-Tree-
 KinTree is a decision-tree-like kinetic model that can automatically identify kinetically essnetial interactions from protein simulation data. The repository provides all-in-one guidance for the usage of the model, including installation, inputs generation, preprocessing, model training, model validation, and visualization. For detailed introduction of the methodology and citation, please refer to \
-{M. Xu et al., XXXXX}
+Manming Xu, Mohammad Tanweer, Shozeb Haider; Rule-Based Machine Learning for Interpretable Kinetic Modeling. J. Chem. Theory Comput. 8 December 2026; 22 (23): 12418–12427. https://doi.org/10.1021/acs.jctc.6c01714
 <img width="1963" height="1033" alt="图片1" src="https://github.com/user-attachments/assets/03f3d521-5253-4426-8efa-3671e4cb5c4f" />
 
 ## Installation
